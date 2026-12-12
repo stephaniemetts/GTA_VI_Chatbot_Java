@@ -1,0 +1,32 @@
+body {
+  /* Climbs out of 'css', enters 'Graphics' */
+    background-image: url('../Graphics/Jason_and_Lucia_Beach_landscape.jpg');
+    
+    /* Ensures the high-res GTA artwork scales beautifully */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed; /* Keeps background static while scrolling */
+    min-height: 100vh;
+
+}
+
+.message-input {
+    padding: 10px;
+    font-size: 16px;
+    width: 80%;
+    margin-right: 10px;
+}
+
+.send-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.chat-output {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 5px;
+}
