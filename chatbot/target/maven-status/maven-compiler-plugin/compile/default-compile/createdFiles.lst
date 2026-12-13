@@ -1,1 +1,10 @@
-com\gtavichatbot\Main.class
+com\chatbot\Models\Question.class
+com\chatbot\Implementation.class
+com\chatbot\Interface.class
+com\chatbot\Models\Document.class
+com\chatbot\Main.class
+com\chatbot\Dao.class
+com\chatbot\Utils.class
+com\chatbot\OllamaHelper.class
+com\chatbot\Controller.class
+com\chatbot\Models\Answer.class

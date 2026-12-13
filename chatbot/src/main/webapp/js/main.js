@@ -7,6 +7,7 @@ const questionAskedDiv = document.querySelector('.question-asked');
 const questionResponseDiv = document.querySelector('.question-response');
 
 form.addEventListener("submit", function(event) {
+
   // Stop the browser from performing the default page refresh/redirect
   event.preventDefault(); 
   
@@ -19,7 +20,25 @@ form.addEventListener("submit", function(event) {
 });
 
 
-function getResponse(input) {
-  //input.fetch();
-  return "test answer";
+async function getResponse(input) {
+  try {
+    const response = await fetch('http://localhost:8080/chatbot/getQuestionResponse', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ questionText: input })
+    });
+
+    if (!response.ok) {
+      throw new Error(`HTTP error! Status: ${response.status}`);
+    }
+
+    // FIX: Parse as plain text since your backend returns a plain String
+    const result = await response.text(); 
+    console.log('Success from backend:', result);
+    return result; // FIX: Moved inside try block so 'result' is accessible
+  } catch (error) {
+    console.error('Error sending data:', error);
+  }
 }

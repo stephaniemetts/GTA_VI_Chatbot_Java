@@ -23,3 +23,10 @@ body {
     font-size: 16px;
     cursor: pointer;
 }
+
+.chat-output {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 5px;
+}
